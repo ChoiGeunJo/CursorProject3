@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이색 직업 박물관 — 특이한 직업들의 세계</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+
+  <header class="hero">
+    <nav class="nav">
+      <span class="logo">이색 직업 박물관</span>
+      <div class="nav-links">
+        <a href="#gallery">전시관</a>
+        <a href="#about">소개</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="hero-tag">세상에는 상상 이상의 직업이 있습니다</p>
+      <h1>특이한 직업<br /><em>박물관</em></h1>
+      <p class="hero-desc">
+        코를 빌려주는 전문가부터 악어의 치아를 닦는 사람까지.<br />
+        일상에서 멀리 떨어진, 놀랍고도 진짜인 직업들을 만나보세요.
+      </p>
+      <a href="#gallery" class="cta-btn">전시관 입장하기</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" id="job-count">12</span>
+        <span class="stat-label">이색 직업</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">8</span>
+        <span class="stat-label">국가</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">상상력</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="gallery" class="gallery-section">
+      <div class="section-header">
+        <h2>전시 컬렉션</h2>
+        <p>카테고리별로 탐색하거나, 무작위로 새로운 직업을 발견해보세요.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">전체</button>
+        <button class="filter-btn" data-filter="science">과학·연구</button>
+        <button class="filter-btn" data-filter="art">예술·창작</button>
+        <button class="filter-btn" data-filter="animal">동물</button>
+        <button class="filter-btn" data-filter="food">음식</button>
+        <button class="filter-btn" data-filter="weird">기묘함</button>
+        <button class="shuffle-btn" id="shuffle-btn">🎲 무작위 추천</button>
+      </div>
+
+      <div class="cards-grid" id="cards-grid"></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-card">
+        <h2>왜 이런 직업이 존재할까요?</h2>
+        <p>
+          세상의 모든 일은 누군가의 손을 거칩니다. 우리가 당연하게 여기는 것들 —
+          향수의 향, 넷플릭스 추천 목록, 놀이공원의 안전 — 뒤에는 전문성을 갖춘
+          사람들이 있습니다. 이 박물관은 그 숨겨진 직업들을 조명합니다.
+        </p>
+        <div class="about-facts">
+          <div class="fact">
+            <span class="fact-icon">🔬</span>
+            <strong>진짜 직업</strong>
+            <span>모든 직업은 실제로 존재하는 직종입니다</span>
+          </div>
+          <div class="fact">
+            <span class="fact-icon">🌍</span>
+            <strong>전 세계</strong>
+            <span>한국부터 일본, 미국까지 다양한 국가</span>
+          </div>
+          <div class="fact">
+            <span class="fact-icon">💡</span>
+            <strong>영감</strong>
+            <span>진로 탐색과 창의적 사고의 촉매제</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modal-close" aria-label="닫기">✕</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>이색 직업 박물관 &copy; 2026 — 세상은 생각보다 훨씬 넓습니다.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
